@@ -21,10 +21,11 @@
       <div class="arena" id="arena">
         <canvas id="game" aria-label="Игра Dead After Dark"></canvas>
         <div class="hud hidden" id="hud">
-          <div class="hud-left"><div class="hud-label">ЗДОРОВЬЕ <span id="health-text">100 / 100</span></div><div class="health-track"><div id="health-bar"></div></div><div class="hud-sub">НЕ ДАЙ ИМ ПОДОЙТИ</div></div>
-          <div class="hud-center"><div class="hud-label">ВОЛНА</div><div class="wave-number" id="wave">01</div></div>
+          <div class="hud-left"><div class="hud-label">ЗДОРОВЬЕ <span id="health-text">100 / 100</span></div><div class="health-track"><div id="health-bar"></div></div><div class="hud-sub">ТОКЕНЫ <span id="tokens">0</span></div></div>
+          <div class="hud-center"><div class="hud-label">ВОЛНА</div><div class="wave-number" id="wave">01</div><div class="hud-sub">УРОВЕНЬ <span id="level">1</span></div></div>
           <div class="hud-right"><div class="hud-label">УБИЙСТВА <span class="red-dot">●</span></div><div class="kill-number" id="kills">000</div><div class="hud-sub">РЕКОРД <span id="best">000</span></div></div>
         </div>
+        <div class="xp-hud hidden" id="xp-hud"><div class="xp-label"><span>ДО УЛУЧШЕНИЯ</span><span id="xp-text">0%</span></div><div class="xp-track"><div id="xp-bar"></div></div></div>
         <button class="pause-btn hidden" id="pause" aria-label="Пауза">Ⅱ</button>
         <div class="announcement hidden" id="announcement"></div>
         <div class="overlay" id="overlay">
@@ -33,22 +34,22 @@
             <div class="eyebrow"><span></span> ВЫЖИВИ ЛЮБОЙ ЦЕНОЙ <span></span></div>
             <div class="intro-kicker">CALINO ARCADE ПРЕДСТАВЛЯЕТ</div>
             <h1>DEAD <em>AFTER</em><br><strong>DARK<span>.</span></strong></h1>
-            <p>Город пал. Ночь только начинается.<br>Сколько волн ты сможешь пережить?</p>
+            <p>Город пал. Ночь только начинается.<br>Мечи вокруг тебя — твоя единственная защита.</p>
             <button class="primary" id="start"><span>НАЧАТЬ ИГРУ</span><b>↗</b></button>
             <div class="intro-hint"><span>✳</span> ЛУЧШЕ ИГРАТЬ СО ЗВУКОМ</div>
           </div>
           <div class="modal hidden" id="modal"></div>
           <div class="overlay-bottom"><span>EST. 2025 <i>—</i> THE END IS NEAR</span><span>NO SAFE PLACE <i>✳</i></span></div>
         </div>
-        <div class="mobile-controls hidden" id="mobile-controls"><div class="joystick" id="joystick"><div class="stick" id="stick"></div></div><div class="mobile-tip">АВТОПРИЦЕЛ<br><strong>ВКЛЮЧЁН</strong></div></div>
+        <div class="mobile-controls hidden" id="mobile-controls"><div class="joystick" id="joystick"><div class="stick" id="stick"></div></div><div class="mobile-tip">МЕЧИ<br><strong>АТАКУЮТ САМИ</strong></div></div>
       </div>
       <div class="game-bottom"><span><b>✳</b> ВЫЖИВАНИЕ — НЕ СЛУЧАЙНОСТЬ</span><span>СДЕЛАНО В CALINO <b>↗</b></span></div>
     </section>
 
     <section class="info">
       <div class="info-heading"><span class="section-num">01 / ПРАВИЛА ИГРЫ</span><h2>НЕ ДАЙ НОЧИ<br><em>ПОГЛОТИТЬ ТЕБЯ.</em></h2><p>Простые правила. Бесконечная орда.<br>Держись как можно дольше.</p></div>
-      <div class="instructions"><div class="instruction"><span class="instruction-icon">⌘</span><div><h3>ДВИГАЙСЯ</h3><p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> или стрелки</p></div><span class="instruction-num">01</span></div><div class="instruction"><span class="instruction-icon crosshair">⊕</span><div><h3>СТРЕЛЯЙ</h3><p>Наводи мышь и зажми кнопку</p></div><span class="instruction-num">02</span></div><div class="instruction"><span class="instruction-icon">✚</span><div><h3>ВЫЖИВАЙ</h3><p>Собирай аптечки и улучшения</p></div><span class="instruction-num">03</span></div></div>
-      <div class="info-note"><span>⚠</span><p>НА ТЕЛЕФОНЕ<br><strong>Двигайся джойстиком — стрельба автоматическая.</strong></p></div>
+      <div class="instructions"><div class="instruction"><span class="instruction-icon">⌘</span><div><h3>ДВИГАЙСЯ</h3><p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> или стрелки</p></div><span class="instruction-num">01</span></div><div class="instruction"><span class="instruction-icon crosshair">⊕</span><div><h3>СРАЖАЙСЯ</h3><p>Мечи вращаются и атакуют сами</p></div><span class="instruction-num">02</span></div><div class="instruction"><span class="instruction-icon">✚</span><div><h3>УЛУЧШАЙСЯ</h3><p>Каждый зомби даёт токен к улучшению</p></div><span class="instruction-num">03</span></div></div>
+      <div class="info-note"><span>⚠</span><p>НА ТЕЛЕФОНЕ<br><strong>Двигайся джойстиком — мечи атакуют сами.</strong></p></div>
     </section>
     <footer><span>© CALINO ARCADE</span><span>НЕ ОГЛЯДЫВАЙСЯ. <b>✳</b></span><span>УДАЧИ ТАМ СНАРУЖИ.</span></footer>
   </main>
